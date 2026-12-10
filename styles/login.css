@@ -17,6 +17,12 @@
   --error-text: #b91c1c;
   --error-bg: #fef2f2;
   --error-border: #ef4444;
+  --info-text: #1d4ed8;
+  --info-bg: #eff6ff;
+  --info-border: #3b82f6;
+  --success-text: #15803d;
+  --success-bg: #f0fdf4;
+  --success-border: #22c55e;
   --disabled-bg: #e2e8f0;
   --disabled-text: #94a3b8;
   --shadow-card: 0 10px 25px -5px rgba(15, 23, 42, 0.08),
@@ -73,6 +79,18 @@ section {
   color: var(--error-text);
   font-size: 0.875rem;
   font-weight: 500;
+}
+
+#form-feedback[data-status="info"] {
+  border-color: var(--info-border);
+  background-color: var(--info-bg);
+  color: var(--info-text);
+}
+
+#form-feedback[data-status="success"] {
+  border-color: var(--success-border);
+  background-color: var(--success-bg);
+  color: var(--success-text);
 }
 
 #form-feedback[hidden] {
